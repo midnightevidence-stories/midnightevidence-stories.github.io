@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://midnightevidence-stories.github.io/sitemap.xml
