@@ -25,6 +25,7 @@ figure{margin:20px 0}figure img{width:100%;border-radius:8px;display:block}figca
 .listen{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid #222836;padding:12px 14px;border-radius:8px;margin:18px 0;font-family:system-ui,sans-serif;font-size:14px;color:var(--mut)}
 .cta{background:var(--card);border-left:4px solid var(--acc);padding:16px 18px;border-radius:6px;margin:34px 0;font-family:system-ui,sans-serif}
 .src{font-family:system-ui,sans-serif;font-size:14px;color:var(--mut)}.src li{margin:4px 0}
+.yt-embed{margin:24px 0;text-align:center}.yt-embed iframe{width:100%;max-width:400px;aspect-ratio:9/16;border:0;border-radius:10px;background:#000}
 .live{display:inline-flex;align-items:center;gap:7px;font-family:system-ui,sans-serif;font-size:12.5px;color:var(--mut);border:1px solid #222836;background:var(--card);border-radius:999px;padding:4px 12px;margin:2px 0 6px}
 .live[hidden]{display:none}
 .live i{width:7px;height:7px;border-radius:50%;background:#3fbf5f;animation:pulse 2s infinite}
