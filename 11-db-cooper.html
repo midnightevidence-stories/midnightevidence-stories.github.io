@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D. B. Cooper: The Hijacker Who Vanished | The Midnight Evidence</title><meta name="description" content="He paid cash for a ticket, took $200,000 and four parachutes, and jumped out of a Boeing 727 into the night. Nobody has been sure who he was since.">
+<meta property="og:title" content="D. B. Cooper: The Hijacker Who Vanished | The Midnight Evidence"><meta property="og:description" content="He paid cash for a ticket, took $200,000 and four parachutes, and jumped out of a Boeing 727 into the night. Nobody has been sure who he was since."><meta property="og:type" content="website">
+<meta property="og:image" content="https://midnightevidence-stories.github.io/cooper.jpg">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3LV6KG6D11"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-3LV6KG6D11");</script>
+<link rel="stylesheet" href="style.css"><link rel="canonical" href="https://midnightevidence-stories.github.io/db-cooper.html"></head><body>
+<header class="site"><a class="brand" href="/">The Midnight <span>Evidence</span></a><nav><a href="/">Stories</a><a href="about.html">About</a><a href="https://www.youtube.com/@MidnightEvidence-h1n">YouTube</a></nav></header>
+<main><article><div class="tag">1971, Pacific Northwest</div><h1>D. B. Cooper: The Hijacker Who Vanished</h1><p class="hook">He paid cash for a ticket, took $200,000 and four parachutes, and jumped out of a Boeing 727 into the night. Nobody has been sure who he was since.</p>
+<div class="live" id="live" hidden></div>
+<figure><img src="cooper.jpg" alt="FBI composite sketch of the hijacker known as D. B. Cooper"><figcaption>FBI composite sketch of the hijacker. U.S. government work, public domain, via <a href="https://commons.wikimedia.org/wiki/File:Cooper_Composite_A.jpg">Wikimedia Commons</a>.</figcaption></figure>
+<div class="listen"><button class="btn" id="play" type="button">Listen to this story</button><button class="btn alt" id="stop" type="button">Stop</button><span id="msg">Uses your device's built-in voice.</span></div>
+<div id="text"><p>On November 24, 1971, the day before Thanksgiving, a man in a dark suit bought a one-way ticket in Portland, Oregon, for Northwest Orient Flight 305 to Seattle. He gave his name as Dan Cooper. Soon after takeoff, he passed a flight attendant a note and showed her a briefcase with what looked like a bomb.</p><p>His demands were specific: $200,000 in $20 bills, and four parachutes. The plane circled over Seattle for hours while the money was gathered. When it landed he let the 36 passengers go, then told the pilots to fly toward Mexico City at low speed with the landing gear down and the rear stairs lowered.</p><p>Somewhere over southwest Washington, in the dark and rain, he went out the back. Crew members felt a change in the plane's pressure at about 8:13 p.m. When the plane landed in Reno, Nevada, the stairs were down and Cooper was gone. Left on the seat were a black clip-on tie, a tie clip, and cigarette butts.</p><p><strong>What we know.</strong> The name "D. B. Cooper" is a reporter's mistake. His real alias was Dan Cooper. Searches by the FBI and the military found no body, no parachute from the jump, and no plan of where he meant to land. In 1980, an eight-year-old boy digging along the Columbia River found about $6,000 of the ransom, the only piece ever recovered. In July 2016, after 45 years, the FBI suspended active work on the case.</p><p><strong>What we do not know.</strong> Who he was and whether he lived. Some experienced skydivers say it was close to impossible to survive a night jump in those conditions, with no sign of real skydiving experience. Others point to his calm planning. Many suspects have been proposed, and none has been proven. A group of private researchers found tiny traces of pure titanium and other rare materials on the tie, which is interesting but does not name anyone.</p><p>The case file runs to 66 volumes. The hijacking led to major security upgrades at airports. The case itself remains open for one simple reason: the physical evidence never led to a man anyone could identify.</p></div>
+
+<div class="cta"><strong>Want more?</strong> New stories every week on the channel.<br><br><a class="btn" href="https://www.youtube.com/@MidnightEvidence-h1n">Subscribe on YouTube</a> </div>
+<h3>Sources</h3><ul class="src"><li><a href="https://en.wikipedia.org/wiki/D._B._Cooper">D. B. Cooper, Wikipedia</a></li><li><a href="https://www.fbi.gov/history/famous-cases/db-cooper-hijacking">FBI, D.B. Cooper Hijacking</a></li></ul>
+<p><a href="/">&larr; All stories</a></p></article></main>
+<script>(function(){var t=document.getElementById('text').innerText,p=document.getElementById('play'),s=document.getElementById('stop'),m=document.getElementById('msg');
+if(!('speechSynthesis' in window)){p.disabled=true;m.textContent='Audio is not supported in this browser.';return}
+p.onclick=function(){speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.95;u.onend=function(){m.textContent='Done.'};speechSynthesis.speak(u);m.textContent='Playing...'};
+s.onclick=function(){speechSynthesis.cancel();m.textContent='Stopped.'};window.addEventListener('pagehide',function(){speechSynthesis.cancel()})})();</script>
+<script>(function(){var b=document.getElementById('live');if(!b)return;
+var DB='https://midnight-evidence-live-default-rtdb.firebaseio.com';
+var slug=location.pathname.split('/').pop().replace(/\.html$/,'');
+var id=Math.random().toString(36).slice(2)+Date.now().toString(36);
+var me=DB+'/presence/'+slug+'/'+id+'.json';
+function beat(){fetch(me,{method:'PUT',body:'{".sv":"timestamp"}'}).then(function(r){return r.json()}).then(function(now){
+if(typeof now!=='number')return;
+return fetch(DB+'/presence/'+slug+'.json?orderBy=%22$value%22&startAt='+(now-45000)).then(function(r){return r.json()}).then(function(d){
+var n=d?Object.keys(d).length:0;if(!n)return;
+b.hidden=false;b.innerHTML='<i></i>'+(n===1?'1 person reading now':n+' people reading now');});}).catch(function(){})}
+if(document.readyState==='complete')beat();else window.addEventListener('load',beat);
+setInterval(beat,20000);
+window.addEventListener('pagehide',function(){fetch(me,{method:'DELETE',keepalive:true}).catch(function(){})})})();</script>
+<footer>The Midnight Evidence. Real unsolved mysteries, told with care. Images are public domain, credited on each story. <a href="https://www.youtube.com/@MidnightEvidence-h1n">Watch on YouTube</a></footer></body></html>
